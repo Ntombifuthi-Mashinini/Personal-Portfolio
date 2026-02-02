@@ -38,7 +38,7 @@ All pages are connected through a shared navigation bar.
 
 ## 🔗 Live Preview
 
-https://ntombifuthi-mashinini.github.io/Basic-HTML-Website/
+https://github.com/Ntombifuthi-Mashinini/Personal-Portfolio/deployments/github-pages
 
 ---
 
